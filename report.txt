@@ -1,0 +1,35 @@
+GEOSPATIAL DATA ANALYSIS REPORT
+Internship Task 3
+Date: 26-06-2026
+
+1. OBJECTIVE
+   Analyze location-based sales data to identify optimal areas
+   for business expansion in Tamil Nadu.
+
+2. TOOLS USED
+   - Python (pandas, folium, plotly)
+   - Interactive HTML Maps and Charts
+
+3. FINDINGS
+
+   High Performing (Covered):
+   - Chennai  → Sales: 95000, Stores: 8
+   - Coimbatore → Sales: 72000, Stores: 3
+
+   Top Expansion Opportunities (High Demand, Low Stores):
+   - Madurai      → Demand: 88, Stores: 2
+   - Tiruppur     → Demand: 83, Stores: 2
+   - Tirunelveli  → Demand: 82, Stores: 1
+   - Tiruchirappalli → Demand: 80, Stores: 2
+   - Thoothukudi  → Demand: 79, Stores: 1
+   - Salem        → Demand: 78, Stores: 1
+
+4. RECOMMENDATIONS
+   - Priority 1: Madurai (highest demand, only 2 stores)
+   - Priority 2: Tiruppur (growing demand, low presence)
+   - Priority 3: Tirunelveli (good demand, only 1 store)
+
+5. CONCLUSION
+   Using geospatial analysis, we identified 7 regions with
+   high demand but low business presence. Expanding into
+   these areas will maximize business growth in Tamil Nadu.
